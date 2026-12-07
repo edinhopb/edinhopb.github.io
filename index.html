@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>EDPBRO Games</title>
+<link rel="icon" href="icon-lvb.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;700;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#07060d;color:#eee;font-family:Nunito,system-ui,sans-serif;overflow-x:hidden}
+.hero{position:relative;height:100vh;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:-10% 0 0 0;background:url(hero_hub.jpg) center/cover;will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,6,13,.1) 30%,#07060d 98%)}
+.hero .in{position:relative;z-index:2;padding:0 7vw 14vh}
+.tag{display:inline-block;font-weight:900;letter-spacing:.2em;font-size:.75rem;color:#ff5cc8;border:1px solid #ff5cc8;padding:.35em .9em;border-radius:99px;margin-bottom:1rem}
+h1{font-family:Bungee,sans-serif;font-size:clamp(2.6rem,9vw,6.5rem);line-height:.95;background:linear-gradient(90deg,#ff5cc8,#8a7dff,#36d6ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 30px rgba(138,125,255,.45))}
+.hero p{font-size:clamp(1rem,2.6vw,1.3rem);max-width:520px;margin-top:1rem;color:#cfcbe6}
+.down{position:absolute;bottom:4vh;left:50%;transform:translateX(-50%);z-index:2;font-size:1.8rem;animation:b 1.6s infinite;color:#fff;text-decoration:none}
+@keyframes b{50%{transform:translate(-50%,10px)}}
+.game{position:relative;min-height:100vh;display:flex;align-items:center;padding:10vh 6vw;overflow:hidden}
+.game .bg{position:absolute;inset:-15% -5%;background-size:cover;background-position:center;filter:brightness(.35) saturate(1.2);will-change:transform}
+.game::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#07060d 0%,transparent 20%,transparent 80%,#07060d 100%)}
+.card{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr 1fr;gap:4vw;align-items:center;width:100%;max-width:1200px;margin:auto}
+.game:nth-of-type(even) .card{grid-template-columns:1fr 1.25fr}
+.game:nth-of-type(even) .shot{order:2}
+.shot{border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 2px var(--c);transform:perspective(900px) rotateY(var(--ry,0deg));transition:transform .2s}
+.shot img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.info .num{font-family:Bungee;color:var(--c);font-size:.9rem;letter-spacing:.15em}
+.info h2{font-family:Bungee,sans-serif;font-size:clamp(2rem,5.5vw,3.6rem);line-height:1;margin:.3rem 0 1rem;text-shadow:0 0 30px var(--c)}
+.info p{color:#d8d4ea;line-height:1.55;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.chips span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:.4em .8em;border-radius:99px;font-size:.85rem;font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--c);color:#0b0a12;font-weight:900;text-decoration:none;padding:1em 1.6em;border-radius:14px;box-shadow:0 10px 30px -5px var(--c);transition:transform .15s}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn img{width:26px;height:26px;border-radius:7px}
+.reveal{opacity:0;transform:translateY(60px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.on{opacity:1;transform:none}
+.info.reveal{transition-delay:.15s}
+.soon{padding:12vh 6vw;text-align:center}
+.soon h3{font-family:Bungee;font-size:clamp(1.4rem,4vw,2.4rem);color:#8a7dff}
+.soon p{color:#9a96b5;margin-top:.6rem}
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:9;display:flex;flex-direction:column;gap:12px}
+.dots a{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.3);display:block;transition:.3s}
+.dots a.on{background:#fff;transform:scale(1.4)}
+footer{text-align:center;padding:4vh;color:#5d5a72;font-size:.85rem}
+@media(max-width:800px){.card,.game:nth-of-type(even) .card{grid-template-columns:1fr}.game:nth-of-type(even) .shot{order:0}.dots{right:8px}}
+</style>
+</head>
+<body>
+<nav class="dots"><a href="#topo"></a><a href="#lvb"></a><a href="#trono"></a><a href="#moderna"></a></nav>
+
+<header class="hero" id="topo">
+  <div class="bg" data-par="0.35"></div>
+  <div class="in">
+    <span class="tag">JOGOS PARA TIKTOK LIVE</span>
+    <h1>EDPBRO<br>GAMES</h1>
+    <p>Jogos interativos onde o chat, as curtidas e os presentes decidem quem vence.</p>
+  </div>
+  <a class="down" href="#lvb">⌄</a>
+</header>
+
+<section class="game" id="lvb" style="--c:#ff5cc8">
+  <div class="bg" data-par="0.25" style="background-image:url(cover_lvb.jpg)"></div>
+  <div class="card">
+    <div class="shot reveal"><img src="cover_lvb.jpg" alt="Luna vs Bolt"></div>
+    <div class="info reveal">
+      <div class="num">01 · DUELO DE ROBÔS</div>
+      <h2>Luna vs Bolt</h2>
+      <p>Luna (rosa) e Bolt (azul) disputam uma barreira de energia numa siderúrgica. O chat escolhe o time, curtidas soltam o feixe de luz e presentes disparam mísseis. Quem empurrar a barreira até o rival vence a rodada.</p>
+      <div class="chips"><span>💬 L ou B</span><span>❤️ Curtidas = feixe</span><span>🎁 Mísseis</span><span>🔥 Combos</span></div>
+      <a class="btn" href="https://edpbro1984.github.io/luna-vs-bolt/"><img src="icon-lvb.png" alt="">Abrir jogo</a>
+    </div>
+  </div>
+</section>
+
+<section class="game" id="trono" style="--c:#ffc83d">
+  <div class="bg" data-par="0.25" style="background-image:url(cover_trono.jpg)"></div>
+  <div class="card">
+    <div class="shot reveal"><img src="cover_trono.jpg" alt="Guerra pelo Trono"></div>
+    <div class="info reveal">
+      <div class="num">02 · ESTRATÉGIA MEDIEVAL</div>
+      <h2>Guerra pelo Trono</h2>
+      <p>Quatro reinos, um trono. Os espectadores entram num castelo, formam exércitos, fazem pactos, traem aliados e enfrentam o Colosso de Pedra. Rosas viram soldados, presentes maiores viram cavaleiros, catapultas e dragões.</p>
+      <div class="chips"><span>🏰 4 reinos</span><span>🤝 Pactos e traições</span><span>🐉 Dragões</span><span>👑 Coroa</span></div>
+      <a class="btn" href="https://edpbro1984.github.io/guerra-pelo-trono/"><img src="icon-trono.png" alt="">Abrir jogo</a>
+    </div>
+  </div>
+</section>
+
+<section class="game" id="moderna" style="--c:#4ade80">
+  <div class="bg" data-par="0.25" style="background-image:url(cover_moderna.jpg)"></div>
+  <div class="card">
+    <div class="shot reveal"><img src="cover_moderna.jpg" alt="Guerra Moderna"></div>
+    <div class="info reveal">
+      <div class="num">03 · GUERRA MODERNA</div>
+      <h2>Guerra Moderna</h2>
+      <p>Quatro nações em guerra contra um Robô Gigante. Líderes lançam bombas, comandantes sobem de nível e os presentes chamam motos com sidecar, tanques e helicópteros pro campo de batalha.</p>
+      <div class="chips"><span>💣 Bombas</span><span>🛸 Drones</span><span>💥 Tanques</span><span>🚁 Helicópteros</span></div>
+      <a class="btn" href="https://edpbro1984.github.io/guerra-moderna/"><img src="icon-moderna.png" alt="">Abrir jogo</a>
+    </div>
+  </div>
+</section>
+
+<section class="soon reveal">
+  <h3>Mais jogos chegando…</h3>
+  <p>Em construção.</p>
+</section>
+<footer>© EDPBRO Games</footer>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on')})},{threshold:.18});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var pars=document.querySelectorAll('[data-par]'),secs=document.querySelectorAll('header,section.game'),dots=document.querySelectorAll('.dots a'),shots=document.querySelectorAll('.shot');
+function tick(){var vh=innerHeight;pars.forEach(function(b){var r=b.parentNode.getBoundingClientRect();b.style.transform='translateY('+(-r.top*b.dataset.par)+'px)'});
+secs.forEach(function(s,i){var r=s.getBoundingClientRect();if(r.top<vh/2&&r.bottom>vh/2)dots.forEach(function(d,j){d.classList.toggle('on',i===j)})});
+shots.forEach(function(s){var r=s.getBoundingClientRect();var p=(r.top+r.height/2-vh/2)/vh;s.style.setProperty('--ry',(p*-10).toFixed(2)+'deg')})}
+addEventListener('scroll',function(){requestAnimationFrame(tick)},{passive:true});tick();
+</script>
+</body>
+</html>
